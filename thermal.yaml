@@ -1,0 +1,5 @@
+train: /home/lucifer/drone_cv/dataset/images/train
+val: /home/lucifer/drone_cv/dataset/images/val
+
+nc: 1
+names: ['person']
